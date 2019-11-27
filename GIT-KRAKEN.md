@@ -9,8 +9,9 @@ När en task i Trello är lagt i "DONE"..:
 // Nu har du försäkrat om att DIN lokala MASTER version är uppdaterad med MASTER i remote.
 
 * Välj DIN branch
-* Merge "MASTER in to BRANCH" ((( Viktigt att det står master to branch, INTE branch to master! )))
+* Merge "MASTER in to BRANCH" ((( Viktigt att det står "master to branch", INTE branch to master )))
 // Nu har du lagt in info från MASTER till DIN branch.
+// OM Merge från MASTER till DIN branch inte fungerar/finns som alternativ, prova vara Aktiv i Master.
 
 * Lös konflikter om det uppstår.
 * Pull ((( Aktiv i DIN branch )))
@@ -20,7 +21,8 @@ När en task i Trello är lagt i "DONE"..:
 // Nu pushar du innehåll från DIN branch till MASTER som ligger LOKALT på din dator
 
 * Välj MASTER
-* Pull
+* Merge DIN branch in till MASTER
+* Pull ((( Aktiv i MASTER )))
 // Försäkra om att du är uppdaterad med senaste versionen.
 * Lös eventuella konflikter
 
